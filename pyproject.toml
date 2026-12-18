@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jodd-crf-lab"
+version = "0.1.0"
+description = "Pure-Python simulation of the Joint Discrete Diffusion CRF head (arXiv:2612.29437)"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+include = ["jodd_crf_lab*"]
